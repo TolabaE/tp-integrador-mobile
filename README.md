@@ -1,13 +1,12 @@
-### Desarrollo de Aplicaciones para Dispositivos Moviles
+# Desarrollo de Aplicaciones para Dispositivos Moviles
 
 ## Trabajo Practico Grupal Integrador
-Martes y Mi´ercoles Turno Noche.
-Comisi´on: 2° A˜no ”B”
-Encuadre General
-El presente trabajo pr´actico propone el desarrollo desde el dise˜no hasta la puesta en producci´on de una
+
+### Encuadre General
+El presente trabajo practico propone el desarrollo desde el dise˜no hasta la puesta en producci´on de una
 aplicaci´on para dispositivos m´oviles con persistencia, debiendo para esto aplicar buenas pr´acticas de arquitectura, dise˜no, pruebas, integraci´on y documentaci´on. La consigna es de tipo abierta, es decir, los
 equipos de trabajo deber´an elegir el dominio real, justificar adecuadamente el problema que se pretende
-resolver y dise˜nar la soluci´on.
+resolver y dise˜nar la solucion.
 El trabajo contar´a con 2 entregas disponibles en el cronograma, las cuales resultar´an de car´acter obligatorio.
 1. H1 - Obligatorio: Figma, flujo de pantallas, repositorio inicializado, tablero de seguimiento, y APK
 Demo (puede ser mockeado). Diagrama inicial de arquitectura con descripci´on de las tecnolog´ıas
